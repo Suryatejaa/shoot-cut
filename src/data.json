@@ -1,0 +1,60 @@
+{
+  "agency": {
+    "name": "Shoot-Cut",
+    "tagline": "We Write. We Shoot. We Edit. We Build.",
+    "description": "A creative powerhouse for brands that want to stand out in the digital noise. From viral reels to seamless web experiences.",
+    "email": "hello@shootcut.agency"
+  },
+  "services": [
+    {
+      "id": "write",
+      "title": "Scripting & Strategy",
+      "description": "Crafting narratives that hook viewers in the first 3 seconds. We write scripts that convert.",
+      "color": "#FF3D00"
+    },
+    {
+      "id": "shoot",
+      "title": "Production",
+      "description": "Professional-grade cinematography tailored for vertical formats. We bring the vision to life.",
+      "color": "#00E5FF"
+    },
+    {
+      "id": "edit",
+      "title": "Post-Production",
+      "description": "Fast-paced, high-retention editing. Transitions that flow and sound design that hits.",
+      "color": "#D400FF"
+    },
+    {
+      "id": "design",
+      "title": "Graphics Design",
+      "description": "Brand identities and social media assets that demand attention.",
+      "color": "#FFD600"
+    },
+    {
+      "id": "build",
+      "title": "Web Development",
+      "description": "High-performance websites that represent your brand as a premium experience.",
+      "color": "#00FF85"
+    }
+  ],
+  "portfolio": [
+    {
+      "category": "Reels",
+      "items": [
+        { "title": "Brand Launch", "client": "XYZ Fashion", "type": "Video" },
+        { "title": "Product Reveal", "client": "TechFlow", "type": "Video" }
+      ]
+    },
+    {
+      "category": "Design",
+      "items": [
+        { "title": "Visual Identity", "client": "Lumina", "type": "Graphics" }
+      ]
+    }
+  ],
+  "contact": {
+    "instagram": "@shootcut.agency",
+    "linkedin": "shoot-cut-agency",
+    "whatsapp": "+1234567890"
+  }
+}

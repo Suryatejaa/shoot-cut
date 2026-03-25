@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Outfit:wght@300;600;800&display=swap');
+
+:root {
+  --bg-color: #0a0a0c;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --accent-primary: #00E5FF; /* From shoot */
+  --accent-secondary: #D400FF; /* From edit */
+  --card-bg: rgba(255, 255, 255, 0.03);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: 15px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.liquid-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.glass {
+  background: var(--card-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--card-border);
+}
+
+.section {
+  min-height: 100vh;
+  padding: 6rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 2; /* Ensure sections are above background */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.interactive {
+  position: relative;
+  z-index: 10;
+}
+
+/* Custom Cursor */
+.cursor {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 10000;
+  mix-blend-mode: difference;
+  transition: transform 0.1s ease-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Media Queries */
+@media (max-width: 1024px) {
+  .section {
+    padding: 4rem 1.2rem;
+  }
+
+  .cursor {
+    display: none !important; /* Force hide custom cursor on touch/mobile devices */
+  }
+
+  body {
+    cursor: auto !important;
+  }
+
+  .services-mobile-stack {
+    flex-direction: column !important;
+    text-align: center;
+    gap: 2rem !important;
+  }
+
+  .services-mobile-visual {
+    height: 300px !important;
+    width: 100% !important;
+  }
+
+  h1 { font-size: 10vw !important; white-space: nowrap; }
+  h2 { font-size: 7vw !important; }
+}
+
+/* Transitions */
+.reveal-text {
+  overflow: hidden;
+}
+
+.reveal-text span {
+  display: block;
+}
+
+/* Liquid Flow Background Utility */
+canvas {
+  touch-action: none;
+}
