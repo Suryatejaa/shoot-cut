@@ -39,7 +39,9 @@ const Hero = () => {
             }}
           >
             {agency.name.split('').map((char, i) => (
-              <span key={i} style={{ display: 'inline-block' }}>{char}</span>
+              <span key={i} style={{ display: 'inline-block' }}>
+                {char === ' ' ? '\u00A0' : char}
+              </span>
             ))}
           </motion.h1>
           

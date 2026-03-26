@@ -1,6 +1,6 @@
 {
   "agency": {
-    "name": "Shoot-Cut",
+    "name": "Shoot-Cut Labs",
     "tagline": "We Write. We Shoot. We Edit. We Build.",
     "description": "A creative powerhouse for brands that want to stand out in the digital noise. From viral reels to seamless web experiences.",
     "email": "hello@shootcut.agency"
@@ -39,16 +39,30 @@
   ],
   "portfolio": [
     {
-      "category": "Reels",
+      "category": "Cinematic Videos",
       "items": [
-        { "title": "Brand Launch", "client": "XYZ Fashion", "type": "Video" },
-        { "title": "Product Reveal", "client": "TechFlow", "type": "Video" }
+        { "title": "Long Form Mastery", "client": "YouTube", "type": "Video", "link": "https://youtu.be/RHFx-o4cv98?si=NgPcc1DgEn8spQ-H", "thumbnail": "https://img.youtube.com/vi/RHFx-o4cv98/maxresdefault.jpg" },
+        { "title": "Narrative Journey", "client": "YouTube", "type": "Video", "link": "https://youtu.be/rFB3LAYHWyg?si=R1ENjKzTtuQcD19G", "thumbnail": "https://img.youtube.com/vi/rFB3LAYHWyg/maxresdefault.jpg" },
+        { "title": "Visual Storytelling", "client": "YouTube", "type": "Video", "link": "https://youtu.be/ZHPuTOtRTdc?si=kvtEZpI2lQJeG4A7", "thumbnail": "https://img.youtube.com/vi/ZHPuTOtRTdc/maxresdefault.jpg" },
+        { "title": "Director's Cut", "client": "YouTube", "type": "Video", "link": "https://youtu.be/iCmZ-O2vm_E?si=HDxPFRE9r1I0Tcca", "thumbnail": "https://img.youtube.com/vi/iCmZ-O2vm_E/maxresdefault.jpg" },
+        { "title": "Production Grade", "client": "YouTube", "type": "Video", "link": "https://youtu.be/y5Gdr0xLokY?si=zsnglbwtLZic8QwC", "thumbnail": "https://img.youtube.com/vi/y5Gdr0xLokY/maxresdefault.jpg" }
       ]
     },
     {
-      "category": "Design",
+      "category": "Viral Reels",
       "items": [
-        { "title": "Visual Identity", "client": "Lumina", "type": "Graphics" }
+        { "title": "High Engagement", "client": "Instagram", "type": "Reel", "link": "https://www.instagram.com/reel/DDjmcfgPiyd/?igsh=M2luN3R4eWFrcjQ=", "thumbnail": "https://scontent.cdninstagram.com/v/t51.71878-15/502772752_2564111463935993_1663782953767325953_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6d80UQXeXgkQ7kNvwFlBjUi&_nc_oc=AdoDpq4zvinV1tT5JW3hXRpFs5-Kxu3yehwNASck0_b6lDtmGkTfBcKCdXQpyFtgVfQk8rcjswuurlej_byRZH4b&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=Rep9oNurPgekCm4rJmYLtw&_nc_ss=7a30f&oh=00_AfxFQF2sQUgV0i9ZYnd3zZ94X5lhCbBMJ0kt21RSYFNyig&oe=69CB5C00" },
+        { "title": "Trend Setter", "client": "Instagram", "type": "Reel", "link": "https://www.instagram.com/reel/DAQ1OJsS_oh/?igsh=MWhwZ3Vtajg2NngzeQ==", "thumbnail": "https://scontent.cdninstagram.com/v/t51.71878-15/504253139_719438747437597_5892096488812934157_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=nHhXjtzaCycQ7kNvwFArkHG&_nc_oc=AdqpefsfF7QmI8bfkinqCGOzLc2h4MVwNn4gsntG6rZfPmURjPYFHIFfa3vr_1MbNnZyI5ODgv4z_N3Iqfem_H0c&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=3fkNB5iFBECMXaCVyr237Q&_nc_ss=7a30f&oh=00_AfyX5ijVpHbu92LHSub5Z2d7aRa81sOzLnaiMey-y8XSEw&oe=69CB4607" },
+        { "title": "Visual Flow", "client": "Instagram", "type": "Reel", "link": "https://www.instagram.com/reel/DTxctijEljd/?igsh=aTR6YXJiOWR0dXE4", "thumbnail": "https://instagram.fhyd1-2.fna.fbcdn.net/v/t51.71878-15/619516466_914623934357311_5007948648222498584_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ig_cache_key=MzgxNDk1NjYzNDEzMzkxMTc3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjY0MHgxMTM2LnNkci5DMyJ9&_nc_ohc=I6vltPLNcpkQ7kNvwGHgwxS&_nc_oc=Ado_QTM-1xoSG_dmeczLFTftniVjDK1mhoRbrMW8lFvlVQSXLcQbaxzZcmendLlQhdXSqVkcsOzqWzn75MG4P1Tz&_nc_ad=z-m&_nc_cid=1174&_nc_zt=23&_nc_ht=instagram.fhyd1-2.fna&_nc_gid=TgbFZ-2tS1USj7M56rQHrw&_nc_ss=7a32e&oh=00_Afzy-TrDu_jnFOm3XVkyTe4EDSKfgWdYNcBIsu0potk9OA&oe=69CB56B5" },
+        { "title": "Fast-Paced Edit", "client": "Instagram", "type": "Reel", "link": "https://www.instagram.com/reel/DWJR78QgRJc/?igsh=MTc3YjVrcTZjMjc5cg==", "thumbnail": "https://scontent.cdninstagram.com/v/t51.71878-15/654479752_2160433491398528_6127948017035900485_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fgKZdK84nuYQ7kNvwFrcPl8&_nc_oc=Adr0i4Lp79tJg7eo0T2xbsl3kB0NuaHSWm0N0ZOg0TWpCqwN2DYDsUKEdnQpMnDb2LaJHmTLpgLelRGWCcEnznDE&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=k9iZ6TNkZW3YZVhROPM-jg&_nc_ss=7a30f&oh=00_Afwwcy_8zOCSCvJyzgROa8uHJ2LQTPR4xT9iVu2-zTu1Ag&oe=69CB5FFF" },
+        { "title": "Aesthetic Reel", "client": "Instagram", "type": "Reel", "link": "https://www.instagram.com/reel/DVTSwdGj3LS/?igsh=MTZqODh1bzBoZzlpbg==", "thumbnail": "https://scontent.cdninstagram.com/v/t51.82787-15/642098033_17865329625590479_8303769450970393270_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=QbBMptELzpEQ7kNvwHg96c-&_nc_oc=AdotosrjqpN5R2vkLtOmsHDbqoys-jCP_j3xYF1cGnapYi8vaMnv1owLOeT9ncnw7dt2-ACtdYcxTicTxJ_i1OEr&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=XQtUvG2HeNvBXGRUo1nOog&_nc_ss=7a30f&oh=00_Afy2AI4P-s300l_NqBMg7wW4knWr_FPxUpq6NxTcI4sTIA&oe=69CB322A" }
+      ]
+    },
+    {
+      "category": "Graphic Design",
+      "items": [
+        { "title": "Brand Identity", "client": "Visual Studio", "type": "Design", "link": "#" },
+        { "title": "Social Assets", "client": "Content Hub", "type": "Design", "link": "#" }
       ]
     }
   ],
